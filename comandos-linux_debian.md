@@ -10,3 +10,5 @@ clear= limpa a tela
 history= exibe os ultimos 1000 comandos excutados
 apt update= atualiza o pacote
 apt install= instala o pacote
+ip addr-verifica informaçoes de rede no linux
+link-ether=makadd
